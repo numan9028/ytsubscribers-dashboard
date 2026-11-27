@@ -158,6 +158,19 @@ export default function EditCategory() {
                     {errors.serviceId && touched.serviceId ? (
                       <div className="error-color">{errors.serviceId}</div>
                     ) : null}
+                    <FormLabel id="shortDescription">Short Description</FormLabel>
+                    <Field
+                      id="shortDescription"
+                      name="shortDescription"
+                      component={TextField}
+                      multiline
+                      minRows={3}
+                      sx={{ width: '93.5%' }}
+                      placeholder="Enter Category Short Description"
+                    />
+                    {errors.shortDescription && touched.shortDescription ? (
+                      <div className="error-color">{errors.shortDescription}</div>
+                    ) : null}
                     <FormLabel id="longDescription">Long Description</FormLabel>
                     <RichTextEditor
                       setFieldValue={setFieldValue}
